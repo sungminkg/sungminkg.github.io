@@ -13,17 +13,12 @@ Previously, I earned my master's degree in Electrical Engineering at the [Univer
 
 # Research Interests
 
-My research focuses on **AI safety** and **Agentic AI**. As AI agents are given more autonomy and access, ensuring that they behave safely becomes crucial. At the same time, I believe today's foundation models are already highly capable, and much of the remaining gap lies in how we use them: how we structure agents, what information each one sees, and what they remember over time.
+My research focuses on **trustworthy agentic AI**: understanding how AI agents make decisions and carry out tasks on our behalf, and making them reliable and safe.
 
-**AI Safety**
+- **Agent Behavior & Safety**: How AI agents perceive and act in real-world environments, how what they see can steer, deceive, or expose them, and how to build agents that stay faithful to their users.
+- **Multi-Agent & Self-Improving Systems**: How multiple agents can work together in agentic workflows for complex tasks, and how to keep systems that improve themselves through recursive self-improvement (RSI) reliable as they operate with less human oversight.
 
-- **Web agent safety**: How visual and textual signals in web pages can steer or mislead screenshot-based agents, and how to measure and defend against such manipulation.
-- **Agentic red teaming and defense**: Agentic systems that automatically discover vulnerabilities and evolve attacks, as well as defenses that evolve alongside them.
-
-**Agentic AI**
-
-- **Scalable agentic memory: learning to forget**: As agents operate over long horizons and learn continually, context keeps accumulating. Compression and efficiency help, but to scale, agents also need to decide what to remove: outdated or stale information that no longer helps, or even actively hurts.
-- **Information flow in multi-agent systems**: Splitting a task across specialized agents with separate inputs lowers cost and contains failures, but it also creates information bottlenecks that can prevent the system from reaching its goal. Giving every agent the full context avoids this, but then the system starts to resemble a single prompted model. I want to understand where the right balance lies, and how to design agent systems that are both effective and safe.
+Previously, I worked on uncertainty quantification for LLMs and efficient federated learning.
 
 I'm always happy to chat and collaborate. If any of these directions resonate with you, feel free to reach out!
 
@@ -84,6 +79,7 @@ I'm always happy to chat and collaborate. If any of these directions resonate wi
 
 <div class="news-scroll">
 <ul>
+  <li><strong>Dec 02, 2026</strong> - Our paper <em>Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents</em> was accepted to the <strong>AAAI-27 Workshop on Agentic Software Engineering</strong>.</li>
   <li><strong>Aug 24, 2026</strong> - Started my Ph.D. journey at TAMU! </li>
   <li><strong>Jun 08, 2026</strong> - I started my summer internship at <a href="https://www.anl.gov/">Argonne National Laboratory</a>, working on agentic paper coder and asynchronous federated learning simulator.</li>
   <li><strong>May 15, 2026</strong> - I graduated from the <a href="https://www.usc.edu">University of Southern California</a> with my M.S. in Electrical Engineering and was selected as an MS Honors Fellow.</li>
