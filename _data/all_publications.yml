@@ -6,6 +6,7 @@
 - title: "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents"
   authors_html: "<span class='me'>Sungmin Kang</span>, Seok-Ju Hahn, Zhengzhong Tu, Kibaek Kim"
   venue: AAAI-27 Workshop on Agentic Software Engineering
+  paper_url: https://arxiv.org/abs/2612.04688
 
 - title: "Uncertainty as Feature Gaps: Epistemic Uncertainty Quantification of LLMs in Contextual Question-Answering"
   authors_html: "Yavuz Faruk Bakman, <span class='me'>Sungmin Kang</span>, Zhiqi Huang, Duygu Nur Yaldiz, Catarina G Bel'em, Chenyang Zhu, Anoop Kumar, Alfy Samuel, Daben Liu, Salman Avestimehr, Sai Praneeth Karimireddy"

@@ -79,7 +79,7 @@ I'm always happy to chat and collaborate. If any of these directions resonate wi
 
 <div class="news-scroll">
 <ul>
-  <li><strong>Dec 02, 2026</strong> - Our paper <em>Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents</em> was accepted to the <strong>AAAI-27 Workshop on Agentic Software Engineering</strong>.</li>
+  <li><strong>Dec 02, 2026</strong> - Our paper <a href="https://arxiv.org/abs/2612.04688"><em>Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents</em></a> was accepted to the <strong>AAAI-27 Workshop on Agentic Software Engineering</strong>.</li>
   <li><strong>Aug 24, 2026</strong> - Started my Ph.D. journey at TAMU! </li>
   <li><strong>Jun 08, 2026</strong> - I started my summer internship at <a href="https://www.anl.gov/">Argonne National Laboratory</a>, working on agentic paper coder and asynchronous federated learning simulator.</li>
   <li><strong>May 15, 2026</strong> - I graduated from the <a href="https://www.usc.edu">University of Southern California</a> with my M.S. in Electrical Engineering and was selected as an MS Honors Fellow.</li>
